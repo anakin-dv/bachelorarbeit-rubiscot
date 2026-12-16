@@ -1,0 +1,17 @@
+# Systemkram
+.DS_Store
+
+# R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Zugangsdaten -- darf nie ins Repo
+.Renviron
+.env
+
+# Vertrauliche Daten -- nicht öffentlich (siehe README)
+data_raw/
+data/
+cache/

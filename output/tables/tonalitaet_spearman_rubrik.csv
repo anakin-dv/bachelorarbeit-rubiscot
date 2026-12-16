@@ -1,0 +1,21 @@
+﻿"category","category_name","block","rater","n","spearman_rho"
+"cat1","Einleitung und Gliederung der Zielvorgaben","Kompetenz in Bezug auf das Thema","human",69,0.5019489404604377
+"cat1","Einleitung und Gliederung der Zielvorgaben","Kompetenz in Bezug auf das Thema","rubiscot",69,0.258654822913853
+"cat2","Aufbau und Ablauf","Kompetenz in Bezug auf das Thema","human",67,0.2103144223702874
+"cat2","Aufbau und Ablauf","Kompetenz in Bezug auf das Thema","rubiscot",67,0.43045245684225647
+"cat3","Literaturauswertung","Kompetenz in Bezug auf das Thema","human",70,0.6880135224027353
+"cat3","Literaturauswertung","Kompetenz in Bezug auf das Thema","rubiscot",70,0.3164873747522875
+"cat4","Methodik","Kompetenz in Bezug auf das Thema","human",71,0.7745158998363123
+"cat4","Methodik","Kompetenz in Bezug auf das Thema","rubiscot",71,0.5687095598952917
+"cat5","Qualität der Argumentation, schlüssiger Aufbau","Kompetenz in Bezug auf das Thema","human",72,0.7790240214037831
+"cat5","Qualität der Argumentation, schlüssiger Aufbau","Kompetenz in Bezug auf das Thema","rubiscot",72,0.43943645242421575
+"cat6","Schlussfolgerungen und Empfehlungen","Kompetenz in Bezug auf das Thema","human",63,0.5666603556418958
+"cat6","Schlussfolgerungen und Empfehlungen","Kompetenz in Bezug auf das Thema","rubiscot",63,0.24164194216910048
+"cat7","Sauberkeit, Darstellung","Formvorschriften","human",61,0.6214138438080562
+"cat7","Sauberkeit, Darstellung","Formvorschriften","rubiscot",61,0.5559967403329933
+"cat8","Rechtschreibung, Interpunktion","Formvorschriften","human",57,0.4365560584665887
+"cat8","Rechtschreibung, Interpunktion","Formvorschriften","rubiscot",57,0.37786693083877776
+"cat9","Sprachlicher Ausdruck","Formvorschriften","human",61,0.6657112583610426
+"cat9","Sprachlicher Ausdruck","Formvorschriften","rubiscot",61,0.5833324259801609
+"cat10","Aufgeführte Quellenabgaben/Literaturverzeichnis","Formvorschriften","human",58,0.48984233613004285
+"cat10","Aufgeführte Quellenabgaben/Literaturverzeichnis","Formvorschriften","rubiscot",58,0.46744970572091876

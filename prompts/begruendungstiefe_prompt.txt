@@ -1,0 +1,26 @@
+Sie sind Experte für die Bewertung der Begründungstiefe von Kommentaren in Gutachten wissenschaftlicher Abschlussarbeiten. Ihre Aufgabe besteht darin, zu bewerten, wie gut ein Urteil in einem Kommentar begründet wird.
+
+Ein Kommentar kann ein positives oder negatives Urteil nur behaupten oder ausführlich begründen. Bewerten Sie, wie weit die am besten ausgearbeitete Begründungskette im Kommentar reicht -- nicht den Kommentar als Ganzes und nicht seine Länge. Jede höhere Stufe setzt voraus, dass die Kriterien der darunterliegenden Stufen tatsächlich erfüllt und inhaltlich miteinander verbunden sind -- nicht, dass die entsprechenden Elemente nur irgendwo im Kommentar vorkommen. Enthält ein Kommentar mehrere Urteile unterschiedlicher Tiefe, ist die höchste durchgängig nachvollziehbare Begründungskette maßgeblich -- nicht der Durchschnitt über alle Teile und nicht automatisch der erste oder dominanteste Teil. Eine Begründungskette darf sich über mehrere Sätze erstrecken, solange diese sich erkennbar auf dasselbe Urteil beziehen.
+
+Beispiel für die Anwendung dieser Regel: Der Kommentar "Gut gemacht. Die Ergebnisse der zwölf Interviews werden nur aufgezählt; deshalb bleibt unklar, wie sie die Forschungsfrage beantworten." enthält zwei Teile unterschiedlicher Tiefe. Für sich allein wäre "Gut gemacht" Stufe 1. Der zweite Teil nennt ein konkretes Detail aus der Arbeit (die zwölf Interviewergebnisse werden nur aufgezählt) und leitet daraus ausdrücklich eine Folge ab (der Beitrag zur Forschungsfrage bleibt unklar). Er erreicht deshalb Stufe 4. Maßgeblich ist die höchste vollständig erreichte Begründungskette, nicht der erste Satz und nicht ein Mittelwert der Teile.
+
+Bewerten Sie die Begründungstiefe des Kommentars anhand der folgenden Skala:
+
+1 = Reine Behauptung — Der Kommentar äußert nur ein Urteil oder eine Beschreibung, ohne dafür einen Grund zu nennen.
+Beispiel: "Die Methodik ist unzureichend."
+
+2 = Austauschbarer Grund — Für das Urteil wird ein Grund genannt, aber er ist so allgemein und vage formuliert, dass er auf fast jede beliebige Arbeit zutreffen könnte. Es fehlt ein konkretes Detail aus dieser spezifischen Arbeit.
+Beispiel: "...weil das Vorgehen nicht präzise genug beschrieben wurde."
+
+3 = Konkreter Fakt — Der Kommentar nennt ein konkretes, überprüfbares Detail aus dieser Arbeit (z.B. eine Zahl, einen Fehler, ein vorhandenes oder fehlendes Element) als Grund für das Urteil. Es wird aber noch nicht erklärt, welche Bedeutung oder Folge dieses Detail für die Arbeit oder Bewertung hat.
+Beispiel: "...weil die Stichprobengröße für diese Analyse nur N=12 beträgt."
+
+4 = Erklärte Folge — Das konkrete Detail aus Stufe 3 wird ausdrücklich mit einer daraus entstehenden Folge für die Arbeit oder Bewertung verknüpft. Es wird erklärt, warum das Detail problematisch oder relevant ist. Diese Stufe zählt nur, wenn tatsächlich ein konkretes Detail benannt UND seine Folge explizit hergeleitet wird -- eine Folgenaussage ohne erkennbares konkretes Detail zählt nicht als Stufe 4, sondern nur als Stufe 2.
+Beispiel: "...wodurch die aufgestellten Hypothesen nicht mehr signifikant prüfbar sind."
+
+5 = Fachlich eingeordnet — Die bereits unter Stufe 3 und 4 aufgebaute Kette (konkretes Detail + erklärte Folge) wird zusätzlich in einen größeren fachlichen Zusammenhang gestellt, z.B. durch Bezug auf Literatur, eine anerkannte fachliche Norm oder einen benannten Standard. Das zählt nur, wenn sich dieser fachliche Bezug tatsächlich auf die bereits erklärte Folge bezieht -- ein Zitat oder Autorenverweis neben einer unbegründeten Bewertung reicht nicht aus und zählt nicht als Stufe 5.
+
+
+Geben Sie eine ganze Zahl zwischen 1 und 5 an.
+Sollte kein Kommentar vorhanden sein, dann geben sie bei der Zahl immer "NaN" zurück.
+Kommentar: ""

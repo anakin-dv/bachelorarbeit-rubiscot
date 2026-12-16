@@ -1,0 +1,9 @@
+﻿"typ","rater","n","n_gesamt","prozent"
+"direktes Zitat","human",30,655,4.580152671755725
+"direktes Zitat","rubiscot",259,655,39.541984732824424
+"Seitenreferenz","human",14,655,2.1374045801526718
+"Seitenreferenz","rubiscot",610,655,93.12977099236642
+"Strukturreferenz","human",154,655,23.51145038167939
+"Strukturreferenz","rubiscot",573,655,87.48091603053435
+"mindestens ein Signal","human",179,655,27.328244274809162
+"mindestens ein Signal","rubiscot",652,655,99.54198473282443

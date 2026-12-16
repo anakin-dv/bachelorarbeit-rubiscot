@@ -1,0 +1,11 @@
+﻿"rater","stufe","n","n_gesamt","prozent"
+"human","reine Behauptung",360,655,54.961832061068705
+"human","austauschbarer Grund",117,655,17.862595419847327
+"human","konkreter Fakt",120,655,18.3206106870229
+"human","erklärte Folge",48,655,7.32824427480916
+"human","fachlich eingeordnet",10,655,1.5267175572519085
+"rubiscot","reine Behauptung",34,655,5.190839694656488
+"rubiscot","austauschbarer Grund",9,655,1.3740458015267176
+"rubiscot","konkreter Fakt",41,655,6.259541984732825
+"rubiscot","erklärte Folge",363,655,55.41984732824427
+"rubiscot","fachlich eingeordnet",208,655,31.755725190839694

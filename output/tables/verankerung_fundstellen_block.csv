@@ -1,0 +1,17 @@
+﻿"block","typ","rater","n","M","SD","Median","Q1","Q3","Min","Max"
+"Kompetenz in Bezug auf das Thema","direktes Zitat","human",418,0.07177033492822966,0.30126388423243367,0,0,0,0,2
+"Kompetenz in Bezug auf das Thema","direktes Zitat","rubiscot",418,0.41866028708133973,0.9288016695682255,0,0,0,0,8
+"Kompetenz in Bezug auf das Thema","Seitenreferenz","human",418,0.03827751196172249,0.27435365424683333,0,0,0,0,3
+"Kompetenz in Bezug auf das Thema","Seitenreferenz","rubiscot",418,4.844497607655502,3.996668980093936,3,2,8,0,20
+"Kompetenz in Bezug auf das Thema","Strukturreferenz","human",418,0.423444976076555,0.977014292945494,0,0,1,0,13
+"Kompetenz in Bezug auf das Thema","Strukturreferenz","rubiscot",418,3.9665071770334928,3.3211519990310276,3,2,5,0,20
+"Kompetenz in Bezug auf das Thema","alle Referenzen","human",418,0.5334928229665071,1.1102650541001642,0,0,1,0,13
+"Kompetenz in Bezug auf das Thema","alle Referenzen","rubiscot",418,9.229665071770334,6.441016675247431,7.5,4,14,0,34
+"Formvorschriften","direktes Zitat","human",237,0.02531645569620253,0.18235862025307448,0,0,0,0,2
+"Formvorschriften","direktes Zitat","rubiscot",237,2.2489451476793247,2.386679343638637,2,0,4,0,10
+"Formvorschriften","Seitenreferenz","human",237,0.016877637130801686,0.1290855952307929,0,0,0,0,1
+"Formvorschriften","Seitenreferenz","rubiscot",237,1.9915611814345993,1.4496976925699598,2,1,3,0,8
+"Formvorschriften","Strukturreferenz","human",237,0.2911392405063291,0.78899043088079,0,0,0,0,6
+"Formvorschriften","Strukturreferenz","rubiscot",237,2.7974683544303796,3.052005787400283,2,1,4,0,12
+"Formvorschriften","alle Referenzen","human",237,0.3333333333333333,0.845392965156869,0,0,0,0,6
+"Formvorschriften","alle Referenzen","rubiscot",237,7.037974683544304,3.3513583306434587,6,4,9,1,16

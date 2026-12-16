@@ -1,0 +1,21 @@
+﻿"category","category_name","block","rater","n","M","SD","Median","Q1","Q3","Min","Max"
+"cat1","Einleitung und Gliederung der Zielvorgaben","Kompetenz in Bezug auf das Thema","human",70,12.757142857142858,11.295036378466882,10,4.25,16,1,57
+"cat1","Einleitung und Gliederung der Zielvorgaben","Kompetenz in Bezug auf das Thema","rubiscot",70,61.6,6.198176449920399,62,56.25,66.75,46,77
+"cat2","Aufbau und Ablauf","Kompetenz in Bezug auf das Thema","human",68,11.867647058823529,19.106851480176257,7.5,3,13,1,140
+"cat2","Aufbau und Ablauf","Kompetenz in Bezug auf das Thema","rubiscot",68,60.76470588235294,9.259311806829073,60.5,54,66.25,43,87
+"cat3","Literaturauswertung","Kompetenz in Bezug auf das Thema","human",71,28.070422535211268,30.987704448083456,22,11,30,2,192
+"cat3","Literaturauswertung","Kompetenz in Bezug auf das Thema","rubiscot",71,180.42253521126761,19.304079488788286,182,167.5,192,130,224
+"cat4","Methodik","Kompetenz in Bezug auf das Thema","human",72,34.041666666666664,24.781545553092528,30.5,16,44.25,1,126
+"cat4","Methodik","Kompetenz in Bezug auf das Thema","rubiscot",72,289.1666666666667,28.101927155609012,287,272.5,306.5,211,348
+"cat5","Qualität der Argumentation, schlüssiger Aufbau","Kompetenz in Bezug auf das Thema","human",73,38.534246575342465,27.95635596175901,33,18,51,2,113
+"cat5","Qualität der Argumentation, schlüssiger Aufbau","Kompetenz in Bezug auf das Thema","rubiscot",73,295.05479452054794,30.001801062120926,292,276,311,216,373
+"cat6","Schlussfolgerungen und Empfehlungen","Kompetenz in Bezug auf das Thema","human",64,11.65625,10.31445087367218,9.5,3,17,1,51
+"cat6","Schlussfolgerungen und Empfehlungen","Kompetenz in Bezug auf das Thema","rubiscot",64,63.046875,9.281197390423285,63.5,56.75,69.25,44,88
+"cat7","Sauberkeit, Darstellung","Formvorschriften","human",61,9.754098360655737,8.722873642909425,8,3,14,1,46
+"cat7","Sauberkeit, Darstellung","Formvorschriften","rubiscot",61,60.967213114754095,7.206402739034119,62,57,66,40,78
+"cat8","Rechtschreibung, Interpunktion","Formvorschriften","human",57,4.43859649122807,3.982181490534918,3,2,6,1,21
+"cat8","Rechtschreibung, Interpunktion","Formvorschriften","rubiscot",57,57.40350877192982,8.9579566569989435,58,52,62,31,78
+"cat9","Sprachlicher Ausdruck","Formvorschriften","human",61,5.524590163934426,4.145706845147354,4,2,7,1,18
+"cat9","Sprachlicher Ausdruck","Formvorschriften","rubiscot",61,56.34426229508197,7.373116134312185,56,52,61,37,73
+"cat10","Aufgeführte Quellenabgaben/Literaturverzeichnis","Formvorschriften","human",58,7.017241379310345,6.392131619613933,6,2,9,1,34
+"cat10","Aufgeführte Quellenabgaben/Literaturverzeichnis","Formvorschriften","rubiscot",58,75.27586206896552,15.338053930228769,73,65,83.75,45,110

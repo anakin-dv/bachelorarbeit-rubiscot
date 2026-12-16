@@ -1,0 +1,21 @@
+﻿"category","category_name","block","rater","n","Median","Q1","Q3"
+"cat1","Einleitung und Gliederung der Zielvorgaben","Kompetenz in Bezug auf das Thema","human",70,5,4,6
+"cat1","Einleitung und Gliederung der Zielvorgaben","Kompetenz in Bezug auf das Thema","rubiscot",70,4,4,5
+"cat2","Aufbau und Ablauf","Kompetenz in Bezug auf das Thema","human",68,6,4,6
+"cat2","Aufbau und Ablauf","Kompetenz in Bezug auf das Thema","rubiscot",68,4,4,4
+"cat3","Literaturauswertung","Kompetenz in Bezug auf das Thema","human",71,5,4,6
+"cat3","Literaturauswertung","Kompetenz in Bezug auf das Thema","rubiscot",71,3,2,4
+"cat4","Methodik","Kompetenz in Bezug auf das Thema","human",72,5,3,6
+"cat4","Methodik","Kompetenz in Bezug auf das Thema","rubiscot",72,4,2,4
+"cat5","Qualität der Argumentation, schlüssiger Aufbau","Kompetenz in Bezug auf das Thema","human",73,5,3,6
+"cat5","Qualität der Argumentation, schlüssiger Aufbau","Kompetenz in Bezug auf das Thema","rubiscot",73,5,3,5
+"cat6","Schlussfolgerungen und Empfehlungen","Kompetenz in Bezug auf das Thema","human",64,5,3,6
+"cat6","Schlussfolgerungen und Empfehlungen","Kompetenz in Bezug auf das Thema","rubiscot",64,4,4,4
+"cat7","Sauberkeit, Darstellung","Formvorschriften","human",61,5,2,6
+"cat7","Sauberkeit, Darstellung","Formvorschriften","rubiscot",61,2,2,3
+"cat8","Rechtschreibung, Interpunktion","Formvorschriften","human",57,5,3,6
+"cat8","Rechtschreibung, Interpunktion","Formvorschriften","rubiscot",57,2,2,2
+"cat9","Sprachlicher Ausdruck","Formvorschriften","human",61,5,4,6
+"cat9","Sprachlicher Ausdruck","Formvorschriften","rubiscot",61,3,2,4
+"cat10","Aufgeführte Quellenabgaben/Literaturverzeichnis","Formvorschriften","human",58,5,3,6
+"cat10","Aufgeführte Quellenabgaben/Literaturverzeichnis","Formvorschriften","rubiscot",58,2,2,2

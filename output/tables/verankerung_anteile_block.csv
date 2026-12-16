@@ -1,0 +1,17 @@
+﻿"block","typ","rater","n","n_gesamt","prozent"
+"Kompetenz in Bezug auf das Thema","direktes Zitat","human",25,418,5.980861244019139
+"Kompetenz in Bezug auf das Thema","direktes Zitat","rubiscot",102,418,24.401913875598087
+"Kompetenz in Bezug auf das Thema","Seitenreferenz","human",10,418,2.3923444976076556
+"Kompetenz in Bezug auf das Thema","Seitenreferenz","rubiscot",403,418,96.41148325358851
+"Kompetenz in Bezug auf das Thema","Strukturreferenz","human",114,418,27.272727272727273
+"Kompetenz in Bezug auf das Thema","Strukturreferenz","rubiscot",395,418,94.49760765550239
+"Kompetenz in Bezug auf das Thema","mindestens ein Signal","human",135,418,32.29665071770335
+"Kompetenz in Bezug auf das Thema","mindestens ein Signal","rubiscot",415,418,99.2822966507177
+"Formvorschriften","direktes Zitat","human",5,237,2.109704641350211
+"Formvorschriften","direktes Zitat","rubiscot",157,237,66.24472573839662
+"Formvorschriften","Seitenreferenz","human",4,237,1.6877637130801688
+"Formvorschriften","Seitenreferenz","rubiscot",207,237,87.34177215189874
+"Formvorschriften","Strukturreferenz","human",40,237,16.877637130801688
+"Formvorschriften","Strukturreferenz","rubiscot",178,237,75.10548523206751
+"Formvorschriften","mindestens ein Signal","human",44,237,18.565400843881857
+"Formvorschriften","mindestens ein Signal","rubiscot",237,237,100

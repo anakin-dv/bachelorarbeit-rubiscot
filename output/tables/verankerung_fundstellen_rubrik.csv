@@ -1,0 +1,81 @@
+﻿"category","category_name","block","typ","rater","n","M","SD","Median","Q1","Q3","Min","Max"
+"cat1","Einleitung und Gliederung der Zielvorgaben","Kompetenz in Bezug auf das Thema","direktes Zitat","human",70,0.04285714285714286,0.26570738431341145,0,0,0,0,2
+"cat1","Einleitung und Gliederung der Zielvorgaben","Kompetenz in Bezug auf das Thema","direktes Zitat","rubiscot",70,0.15714285714285714,0.40417080209619394,0,0,0,0,2
+"cat1","Einleitung und Gliederung der Zielvorgaben","Kompetenz in Bezug auf das Thema","Seitenreferenz","human",70,0.014285714285714285,0.11952286093343936,0,0,0,0,1
+"cat1","Einleitung und Gliederung der Zielvorgaben","Kompetenz in Bezug auf das Thema","Seitenreferenz","rubiscot",70,1.6285714285714286,0.6178839197634758,2,1,2,0,4
+"cat1","Einleitung und Gliederung der Zielvorgaben","Kompetenz in Bezug auf das Thema","Strukturreferenz","human",70,0.42857142857142855,0.6930593502290829,0,0,1,0,2
+"cat1","Einleitung und Gliederung der Zielvorgaben","Kompetenz in Bezug auf das Thema","Strukturreferenz","rubiscot",70,1.5285714285714285,0.9436504599035548,1,1,2,0,4
+"cat1","Einleitung und Gliederung der Zielvorgaben","Kompetenz in Bezug auf das Thema","alle Referenzen","human",70,0.4857142857142857,0.8295774573624666,0,0,1,0,4
+"cat1","Einleitung und Gliederung der Zielvorgaben","Kompetenz in Bezug auf das Thema","alle Referenzen","rubiscot",70,3.3142857142857145,1.2802044350201005,3,3,4,0,8
+"cat2","Aufbau und Ablauf","Kompetenz in Bezug auf das Thema","direktes Zitat","human",68,0,0,0,0,0,0,0
+"cat2","Aufbau und Ablauf","Kompetenz in Bezug auf das Thema","direktes Zitat","rubiscot",68,0.39705882352941174,1.2829502599954823,0,0,0,0,8
+"cat2","Aufbau und Ablauf","Kompetenz in Bezug auf das Thema","Seitenreferenz","human",68,0,0,0,0,0,0,0
+"cat2","Aufbau und Ablauf","Kompetenz in Bezug auf das Thema","Seitenreferenz","rubiscot",68,1.7205882352941178,1.1042061812024937,2,1,2,0,6
+"cat2","Aufbau und Ablauf","Kompetenz in Bezug auf das Thema","Strukturreferenz","human",68,0.6323529411764706,1.7441108735527544,0,0,1,0,13
+"cat2","Aufbau und Ablauf","Kompetenz in Bezug auf das Thema","Strukturreferenz","rubiscot",68,4.323529411764706,1.7825118656998733,4,3,5,1,11
+"cat2","Aufbau und Ablauf","Kompetenz in Bezug auf das Thema","alle Referenzen","human",68,0.6323529411764706,1.7441108735527544,0,0,1,0,13
+"cat2","Aufbau und Ablauf","Kompetenz in Bezug auf das Thema","alle Referenzen","rubiscot",68,6.4411764705882355,2.5356111626969398,6,5,8,1,15
+"cat3","Literaturauswertung","Kompetenz in Bezug auf das Thema","direktes Zitat","human",71,0.1267605633802817,0.41160235542810464,0,0,0,0,2
+"cat3","Literaturauswertung","Kompetenz in Bezug auf das Thema","direktes Zitat","rubiscot",71,0.4225352112676056,0.822226451793038,0,0,1,0,4
+"cat3","Literaturauswertung","Kompetenz in Bezug auf das Thema","Seitenreferenz","human",71,0.09859154929577464,0.38377558834985803,0,0,0,0,2
+"cat3","Literaturauswertung","Kompetenz in Bezug auf das Thema","Seitenreferenz","rubiscot",71,5.577464788732394,2.115669241168895,6,4,7,0,12
+"cat3","Literaturauswertung","Kompetenz in Bezug auf das Thema","Strukturreferenz","human",71,0.2535211267605634,0.6911338480901186,0,0,0,0,3
+"cat3","Literaturauswertung","Kompetenz in Bezug auf das Thema","Strukturreferenz","rubiscot",71,3.183098591549296,1.9878909078642661,3,2,4,0,9
+"cat3","Literaturauswertung","Kompetenz in Bezug auf das Thema","alle Referenzen","human",71,0.4788732394366197,1.053689503324627,0,0,0,0,5
+"cat3","Literaturauswertung","Kompetenz in Bezug auf das Thema","alle Referenzen","rubiscot",71,9.183098591549296,3.0766858753950057,9,7,11,1,16
+"cat4","Methodik","Kompetenz in Bezug auf das Thema","direktes Zitat","human",72,0.08333333333333333,0.2783249696530916,0,0,0,0,1
+"cat4","Methodik","Kompetenz in Bezug auf das Thema","direktes Zitat","rubiscot",72,0.8194444444444444,1.2140769273824883,0,0,1,0,4
+"cat4","Methodik","Kompetenz in Bezug auf das Thema","Seitenreferenz","human",72,0,0,0,0,0,0,0
+"cat4","Methodik","Kompetenz in Bezug auf das Thema","Seitenreferenz","rubiscot",72,8.777777777777779,3.525449615605827,9,7,10,0,19
+"cat4","Methodik","Kompetenz in Bezug auf das Thema","Strukturreferenz","human",72,0.4027777777777778,0.8334506959609603,0,0,1,0,4
+"cat4","Methodik","Kompetenz in Bezug auf das Thema","Strukturreferenz","rubiscot",72,6.847222222222222,3.9205479719837606,6,4,9,1,16
+"cat4","Methodik","Kompetenz in Bezug auf das Thema","alle Referenzen","human",72,0.4861111111111111,0.9191707155810865,0,0,1,0,5
+"cat4","Methodik","Kompetenz in Bezug auf das Thema","alle Referenzen","rubiscot",72,16.444444444444443,4.869823402208862,15,13,18,7,33
+"cat5","Qualität der Argumentation, schlüssiger Aufbau","Kompetenz in Bezug auf das Thema","direktes Zitat","human",73,0.136986301369863,0.41883000042282753,0,0,0,0,2
+"cat5","Qualität der Argumentation, schlüssiger Aufbau","Kompetenz in Bezug auf das Thema","direktes Zitat","rubiscot",73,0.589041095890411,0.8633850762865535,0,0,1,0,3
+"cat5","Qualität der Argumentation, schlüssiger Aufbau","Kompetenz in Bezug auf das Thema","Seitenreferenz","human",73,0.0958904109589041,0.50454554803869,0,0,0,0,3
+"cat5","Qualität der Argumentation, schlüssiger Aufbau","Kompetenz in Bezug auf das Thema","Seitenreferenz","rubiscot",73,9.027397260273972,3.4559634560331847,10,7,10,0,20
+"cat5","Qualität der Argumentation, schlüssiger Aufbau","Kompetenz in Bezug auf das Thema","Strukturreferenz","human",73,0.4383561643835616,0.8496126792359074,0,0,1,0,4
+"cat5","Qualität der Argumentation, schlüssiger Aufbau","Kompetenz in Bezug auf das Thema","Strukturreferenz","rubiscot",73,6.1506849315068495,3.7773860482728603,6,3,8,0,20
+"cat5","Qualität der Argumentation, schlüssiger Aufbau","Kompetenz in Bezug auf das Thema","alle Referenzen","human",73,0.6712328767123288,1.167318800125455,0,0,1,0,6
+"cat5","Qualität der Argumentation, schlüssiger Aufbau","Kompetenz in Bezug auf das Thema","alle Referenzen","rubiscot",73,15.767123287671232,5.324264550008567,15,13,18,3,34
+"cat6","Schlussfolgerungen und Empfehlungen","Kompetenz in Bezug auf das Thema","direktes Zitat","human",64,0.03125,0.17536809360305042,0,0,0,0,1
+"cat6","Schlussfolgerungen und Empfehlungen","Kompetenz in Bezug auf das Thema","direktes Zitat","rubiscot",64,0.078125,0.3238992347717331,0,0,0,0,2
+"cat6","Schlussfolgerungen und Empfehlungen","Kompetenz in Bezug auf das Thema","Seitenreferenz","human",64,0.015625,0.125,0,0,0,0,1
+"cat6","Schlussfolgerungen und Empfehlungen","Kompetenz in Bezug auf das Thema","Seitenreferenz","rubiscot",64,1.671875,0.7570764046908889,2,1,2,0,4
+"cat6","Schlussfolgerungen und Empfehlungen","Kompetenz in Bezug auf das Thema","Strukturreferenz","human",64,0.390625,0.5805631502503164,0,0,1,0,2
+"cat6","Schlussfolgerungen und Empfehlungen","Kompetenz in Bezug auf das Thema","Strukturreferenz","rubiscot",64,1.390625,1.2033971424844263,1,1,2,0,6
+"cat6","Schlussfolgerungen und Empfehlungen","Kompetenz in Bezug auf das Thema","alle Referenzen","human",64,0.4375,0.6139903313441727,0,0,1,0,2
+"cat6","Schlussfolgerungen und Empfehlungen","Kompetenz in Bezug auf das Thema","alle Referenzen","rubiscot",64,3.140625,1.5416666666666667,3,2,4,0,9
+"cat7","Sauberkeit, Darstellung","Formvorschriften","direktes Zitat","human",61,0,0,0,0,0,0,0
+"cat7","Sauberkeit, Darstellung","Formvorschriften","direktes Zitat","rubiscot",61,0.6885245901639344,0.9405846339122879,0,0,2,0,3
+"cat7","Sauberkeit, Darstellung","Formvorschriften","Seitenreferenz","human",61,0.03278688524590164,0.1795562228341584,0,0,0,0,1
+"cat7","Sauberkeit, Darstellung","Formvorschriften","Seitenreferenz","rubiscot",61,1.3278688524590163,1.0443708069999187,1,1,2,0,4
+"cat7","Sauberkeit, Darstellung","Formvorschriften","Strukturreferenz","human",61,0.8524590163934426,1.3017432616017963,0,0,1,0,6
+"cat7","Sauberkeit, Darstellung","Formvorschriften","Strukturreferenz","rubiscot",61,7.163934426229508,2.402639714070425,7,6,9,2,12
+"cat7","Sauberkeit, Darstellung","Formvorschriften","alle Referenzen","human",61,0.8852459016393442,1.3178057602916764,0,0,2,0,6
+"cat7","Sauberkeit, Darstellung","Formvorschriften","alle Referenzen","rubiscot",61,9.180327868852459,2.7719319178827337,9,7,11,3,15
+"cat8","Rechtschreibung, Interpunktion","Formvorschriften","direktes Zitat","human",57,0,0,0,0,0,0,0
+"cat8","Rechtschreibung, Interpunktion","Formvorschriften","direktes Zitat","rubiscot",57,4.684210526315789,2.4213182266871116,5,3,6,0,9
+"cat8","Rechtschreibung, Interpunktion","Formvorschriften","Seitenreferenz","human",57,0,0,0,0,0,0,0
+"cat8","Rechtschreibung, Interpunktion","Formvorschriften","Seitenreferenz","rubiscot",57,2.526315789473684,1.7738704973456725,2,1,4,0,7
+"cat8","Rechtschreibung, Interpunktion","Formvorschriften","Strukturreferenz","human",57,0,0,0,0,0,0,0
+"cat8","Rechtschreibung, Interpunktion","Formvorschriften","Strukturreferenz","rubiscot",57,1.5087719298245614,1.3903083807140448,1,0,2,0,6
+"cat8","Rechtschreibung, Interpunktion","Formvorschriften","alle Referenzen","human",57,0,0,0,0,0,0,0
+"cat8","Rechtschreibung, Interpunktion","Formvorschriften","alle Referenzen","rubiscot",57,8.719298245614034,3.1721690751919276,9,6,11,3,16
+"cat9","Sprachlicher Ausdruck","Formvorschriften","direktes Zitat","human",61,0.08196721311475409,0.3314152464413345,0,0,0,0,2
+"cat9","Sprachlicher Ausdruck","Formvorschriften","direktes Zitat","rubiscot",61,2.5245901639344264,2.03802647494293,2,1,3,0,10
+"cat9","Sprachlicher Ausdruck","Formvorschriften","Seitenreferenz","human",61,0.01639344262295082,0.12803687993289598,0,0,0,0,1
+"cat9","Sprachlicher Ausdruck","Formvorschriften","Seitenreferenz","rubiscot",61,1.9344262295081966,1.2893002295692082,2,1,2,0,7
+"cat9","Sprachlicher Ausdruck","Formvorschriften","Strukturreferenz","human",61,0,0,0,0,0,0,0
+"cat9","Sprachlicher Ausdruck","Formvorschriften","Strukturreferenz","rubiscot",61,1.5901639344262295,1.308651330955243,1,1,2,0,5
+"cat9","Sprachlicher Ausdruck","Formvorschriften","alle Referenzen","human",61,0.09836065573770492,0.3960184352942375,0,0,0,0,2
+"cat9","Sprachlicher Ausdruck","Formvorschriften","alle Referenzen","rubiscot",61,6.049180327868853,2.51943267098102,6,4,8,2,14
+"cat10","Aufgeführte Quellenabgaben/Literaturverzeichnis","Formvorschriften","direktes Zitat","human",58,0.017241379310344827,0.13130643285972254,0,0,0,0,1
+"cat10","Aufgeführte Quellenabgaben/Literaturverzeichnis","Formvorschriften","direktes Zitat","rubiscot",58,1.206896551724138,1.672886157027389,1,0,2,0,8
+"cat10","Aufgeführte Quellenabgaben/Literaturverzeichnis","Formvorschriften","Seitenreferenz","human",58,0.017241379310344827,0.13130643285972254,0,0,0,0,1
+"cat10","Aufgeführte Quellenabgaben/Literaturverzeichnis","Formvorschriften","Seitenreferenz","rubiscot",58,2.2241379310344827,1.3770436608180414,2,1,3,0,8
+"cat10","Aufgeführte Quellenabgaben/Literaturverzeichnis","Formvorschriften","Strukturreferenz","human",58,0.29310344827586204,0.5300983255253151,0,0,0.75,0,2
+"cat10","Aufgeführte Quellenabgaben/Literaturverzeichnis","Formvorschriften","Strukturreferenz","rubiscot",58,0.7413793103448276,0.928313785946575,0.5,0,1,0,4
+"cat10","Aufgeführte Quellenabgaben/Literaturverzeichnis","Formvorschriften","alle Referenzen","human",58,0.3275862068965517,0.6853845388701164,0,0,0.75,0,4
+"cat10","Aufgeführte Quellenabgaben/Literaturverzeichnis","Formvorschriften","alle Referenzen","rubiscot",58,4.172413793103448,2.1694686149804885,4,3,5,1,11
