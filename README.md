@@ -28,8 +28,9 @@ Aus diesen Gründen nicht enthalten sind:
 - `data_raw/` – Rohdaten (Gutachten, RubiSCoT-Beurteilungen, Faktizitäts-Einstufungen, Validierungskodierungen)
 - `data/` – daraus abgeleitete Zwischen- und Messdaten auf Kommentarebene
 - `cache/` – gecachte GPT-4o-mini-Antworten (enthalten die Kommentartexte)
+- `rubiscot/` – die in der Arbeit genannten RubiSCoT-Prompts, Bewertungsraster und Erwartungsdokumente (Abschnitt 3.2.3). Sie stammen von den Entwicklern des Frameworks (Fröhlich & Schlippe, 2026) und werden deshalb nicht öffentlich weitergegeben.
 
-Die Rohdaten sind **auf begründete Anfrage** beim Verfasser bzw. beim Betreuer erhältlich, soweit die IU der Weitergabe zustimmt. Enthalten und frei nutzbar sind die Skripte, die Kodier-Prompts sowie alle aggregierten Ergebnistabellen und Abbildungen, auf denen die Arbeit beruht.
+Diese Dateien liegen in einem nicht öffentlichen Repository und sind **auf begründete Anfrage** beim Verfasser bzw. beim Betreuer erhältlich, soweit die IU der Weitergabe zustimmt. Enthalten und frei nutzbar sind die Skripte, die Kodier-Prompts sowie alle aggregierten Ergebnistabellen und Abbildungen, auf denen die Arbeit beruht.
 
 ### Erwartetes Format der Rohdaten
 
